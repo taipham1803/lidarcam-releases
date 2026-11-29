@@ -3,42 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lidar Cam 3D Model · 3D scanner for iPhone</title>
-<meta name="description" content="Scan rooms, objects and spaces into 3D models, floor plans and point clouds with your iPhone's LiDAR. 100% on-device, no account, no upload.">
+<title>Lidar Cam 3D Model · LiDAR 3D scanner, measurements &amp; floor plans</title>
+<meta name="description" content="Scan rooms and objects into textured 3D models, measure anything and get floor plans automatically, with your iPhone or iPad LiDAR. Processed on device. No account.">
 <meta property="og:title" content="Lidar Cam 3D Model">
-<meta property="og:description" content="LiDAR 3D scanner for iPhone and iPad. Models, floor plans, point clouds. 100% on-device.">
-<meta property="og:image" content="assets/icon.png">
+<meta property="og:description" content="Scan rooms and objects into textured 3D models, measure anything and get floor plans automatically, with your iPhone or iPad LiDAR. Processed on device. No account.">
+<meta property="og:image" content="https://taipham1803.github.io/lidarcam-releases/assets/media/promo-poster.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://taipham1803.github.io/lidarcam-releases/">
+<link rel="alternate" hreflang="vi" href="https://taipham1803.github.io/lidarcam-releases/vi.html">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/landing.css">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="./"><img src="assets/icon.png" alt="">Lidar Cam 3D Model</a>
-  <nav><a href="./" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
+<body class="landing">
+<header class="site"><div class="wrap wide">
+  <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Lidar Cam 3D Model</a>
+  <nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a><a class="lang-switch" href="vi.html" hreflang="vi">Tiếng Việt</a></nav>
 </div></header>
 
-<main class="wrap">
-  <section class="hero">
-    <img src="assets/icon.png" alt="Lidar Cam 3D Model icon">
-    <h1>Scan the real world into 3D</h1>
-    <p>Rooms, objects and whole homes into textured 3D models, measured floor plans and point clouds, using your iPhone or iPad LiDAR. Everything runs on your device.</p>
-    <p lang="vi" style="margin-top:10px;font-size:16px">Quét phòng, đồ vật và cả căn nhà thành model 3D, mặt bằng có kích thước và point cloud bằng LiDAR của iPhone/iPad. Mọi xử lý diễn ra ngay trên máy.</p>
-    <a class="badge" href="#" aria-disabled="true">Coming soon on the App Store</a>
+<main>
+  <section class="hero2 wrap wide">
+    <div class="copy">
+      <p class="kicker">LiDAR 3D scanner for iPhone &amp; iPad</p>
+      <h1>Scan the real world <span>into 3D.</span></h1>
+      <p class="lead">Walk through a room and get a photo-real 3D model, accurate measurements and a floor plan you can print, all built right on your device.</p>
+      <div class="ctas"><span class="btn primary soon"> Coming soon on the App Store</span><a class="btn ghost" href="#video">▶ Watch the 30-second tour</a></div>
+      <ul class="trust"><li>No account</li><li>No upload</li><li>Works offline</li></ul>
+    </div>
+    <div class="art"><div class="phone video"><video src="assets/media/promo-portrait.mp4" poster="assets/media/promo-portrait-poster.jpg" autoplay muted loop playsinline></video></div></div>
   </section>
 
-  <div class="grid">
-    <div class="card"><h3>Live coverage guidance</h3><p>Red/green overlay shows what still needs scanning, with warnings for speed, light and tracking.</p></div>
-    <div class="card"><h3>Never lose a scan</h3><p>Raw data is saved continuously; interrupted scans are rebuilt automatically.</p></div>
-    <div class="card"><h3>Floor plans</h3><p>Multi-room plans with dimensions and areas. Export PDF at true scale, DXF for CAD, SVG and CSV.</p></div>
-    <div class="card"><h3>Every format</h3><p>GLB, USDZ, OBJ, FBX, STL, 3MF, PLY, E57, LAS, Gaussian splat .ply and a self-contained 3D web page.</p></div>
-    <div class="card"><h3>3D printing ready</h3><p>Fill holes, smooth, cut a flat base and export watertight STL/3MF in millimeters.</p></div>
-    <div class="card"><h3>Private by design</h3><p>No account, no upload, no analytics. Your scans never leave your device unless you share them.</p></div>
-  </div>
+  <section class="feature">
+    <div class="copy"><h2>Photo-real 3D models</h2><p>LiDAR captures the shape, the camera paints it. Live guidance shows what still needs scanning, and interrupted scans are recovered automatically.</p><ul><li>Textures up to 8K</li><li>Mirror reflections cleaned up automatically</li><li>Walk-through and dollhouse views</li></ul></div>
+    <div class="art"><img class="float" src="assets/media/room-3d.webp" alt="Photo-real 3D models" loading="lazy"></div>
+  </section>
+  <section class="feature flip">
+    <div class="copy"><h2>Measure anything</h2><p>Tap two points on the model for a real-world distance. Calibrate with one known length and every measurement follows.</p><ul><li>Lengths, heights and areas</li><li>Furniture detected with width × depth × height</li><li>Boxes, cylinders and spheres fitted to real objects</li></ul></div>
+    <div class="art"><div class="phone"><img src="assets/shots/ui-viewer.jpg" alt="Measure anything" loading="lazy"></div></div>
+  </section>
+  <section class="feature">
+    <div class="copy"><h2>Floor plans, automatically</h2><p>Walls, doors, windows and furniture are recognized while you scan. Switch between a 3D dollhouse and a measured 2D plan.</p><ul><li>Room areas and perimeters</li><li>Multi-room and multi-floor plans</li><li>Edit corners and dimensions by hand</li></ul></div>
+    <div class="art"><img class="float" src="assets/media/plan-3d.webp" alt="Floor plans, automatically" loading="lazy"></div>
+  </section>
+  <section class="feature flip">
+    <div class="copy"><h2>Print-ready drawings</h2><p>Export a drawing at a true architectural scale with a title block, scale bar and schedules, in color, monochrome or listing style.</p><ul><li>PDF · PNG · SVG · DXF · CSV · JSON</li><li>A4 or A3, auto scale 1:50 to 1:200</li><li>Your logo and company on every sheet</li></ul></div>
+    <div class="art"><img class="sheet" src="assets/media/plan-sheet.jpg" alt="Print-ready drawings" loading="lazy"></div>
+  </section>
+  <section class="feature">
+    <div class="copy"><h2>Client-ready reports</h2><p>One tap turns a scan into a branded PDF report with site photos, notes, measurements and the floor plan.</p><ul><li>Business card on every shared 3D page</li><li>Voice and photo notes pinned to the model</li><li>On-device AI summary</li></ul></div>
+    <div class="art"><div class="phone"><img src="assets/shots/ui-report.jpg" alt="Client-ready reports" loading="lazy"></div></div>
+  </section>
+
+  <section class="formats wrap wide">
+    <h2>Works with every 3D tool</h2>
+    <p>Send a model to Blender, SketchUp, AutoCAD, Unity, a 3D printer, or just a link-free 3D page anyone can open in a browser.</p>
+    <div class="chips"><span>USDZ</span><span>GLB</span><span>OBJ</span><span>FBX</span><span>STL</span><span>3MF</span><span>PLY</span><span>E57</span><span>LAS</span><span>PDF</span><span>DXF</span><span>SVG</span><span>HTML</span></div>
+  </section>
+
+  <section class="shots">
+    <h2 class="wrap wide">See it in action</h2>
+    <div class="strip"><img src="assets/shots/01-hero.jpg" alt="" loading="lazy"><img src="assets/shots/02-viewer.jpg" alt="" loading="lazy"><img src="assets/shots/03-plan3d.jpg" alt="" loading="lazy"><img src="assets/shots/04-planexport.jpg" alt="" loading="lazy"><img src="assets/shots/05-export.jpg" alt="" loading="lazy"><img src="assets/shots/06-report.jpg" alt="" loading="lazy"><img src="assets/shots/07-home.jpg" alt="" loading="lazy"><img src="assets/shots/08-settings.jpg" alt="" loading="lazy"></div>
+  </section>
+
+  <section id="video" class="video-block wrap wide">
+    <h2>A 30-second tour</h2>
+    <video src="assets/media/promo-landscape.mp4" poster="assets/media/promo-poster.jpg" controls muted playsinline preload="metadata"></video>
+  </section>
+
+  <section class="band wrap wide">
+    <div><h2>Private by design</h2><p>Every scan is captured, processed and stored on your iPhone or iPad. No account, no cloud, no analytics, no ads. Your data only leaves the device when you share it.</p><a href="privacy.html">Read the privacy policy →</a></div>
+    <div><h2>Free to start</h2><p>Scan, view, measure and export in the free version. Pro removes the time limit and unlocks 8K textures, every export format, Monochrome and Listing plan styles, branding and backups.</p></div>
+  </section>
+
+  <section class="faq wrap">
+    <h2>Questions</h2>
+    <details><summary>Which devices are supported?</summary><p>Scanning needs a LiDAR Scanner: iPhone 12 Pro or later Pro models, and iPad Pro (2020 or later), on iOS 17 or later. On other devices you can open, measure and export scans shared with you.</p></details><details><summary>Does the app upload my scans?</summary><p>No. Everything happens on your device. Nothing is uploaded unless you export or share a file yourself.</p></details><details><summary>How accurate are the measurements?</summary><p>LiDAR is typically accurate to about 1–2 cm at room scale. Scan slowly from several angles, and calibrate with a known length when it matters.</p></details>
+    <p><a href="support.html">More answers on the support page →</a></p>
+  </section>
+
+  <section class="final wrap">
+    <img src="assets/icon.png" alt="">
+    <h2>Lidar Cam 3D Model</h2>
+    <p>Made for architects, surveyors, contractors, real estate and anyone who measures rooms.</p>
+    <div class="ctas"><span class="btn primary soon"> Coming soon on the App Store</span></div>
+  </section>
 </main>
 
-<footer class="site"><div class="wrap">
+<footer class="site"><div class="wrap wide">
   <span>© 2026 Lidar Cam 3D Model</span>
-  <span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a></span>
+  <span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a> · <a href="vi.html">Tiếng Việt</a></span>
 </div></footer>
 </body>
 </html>
